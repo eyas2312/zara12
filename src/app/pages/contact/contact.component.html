@@ -1,0 +1,64 @@
+<div class="contact-page">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h1>Contactez-nous</h1>
+            <p class="subtitle">Nous aimerions avoir de vos nouvelles</p>
+
+            <div class="info-section">
+                <h3>Rendez-nous visite</h3>
+                <p>gafsa,Tunisie</p>
+            </div>
+
+            <div class="info-section">
+                <h3>Informations de Contact</h3>
+                <p>
+                    <strong>Email:</strong> eyasouey@fashionstore.com<br>
+                    <strong>Téléphone:</strong> +216 23676163
+                </p>
+            </div>
+
+            <div class="info-section">
+                <h3>Heures d'Ouverture</h3>
+                <p>
+                    Lundi - Vendredi : 9h00 - 18h00<br>
+                    Samedi : 10h00 - 16h00<br>
+                    Dimanche : Fermé
+                </p>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <h2>Envoyez-nous un message</h2>
+
+            <form (ngSubmit)="submitForm()" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" [(ngModel)]="name" name="name" placeholder="Votre nom" required
+                        class="form-input" />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" [(ngModel)]="email" name="email" placeholder="Votre email" required
+                        class="form-input" />
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" [(ngModel)]="message" name="message" placeholder="Votre message" rows="6"
+                        required class="form-textarea"></textarea>
+                </div>
+
+                <div class="success-message" *ngIf="successMessage">
+                    {{ successMessage }}
+                </div>
+
+                <div class="error-message" *ngIf="errorMessage">
+                    {{ errorMessage }}
+                </div>
+
+                <button type="submit" class="btn-submit">Envoyer le message</button>
+            </form>
+        </div>
+    </div>
+</div>

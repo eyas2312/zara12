@@ -1,0 +1,23 @@
+{
+  "id": 13,
+  "name": "Jupe Crayon",
+  "price": 49.99,
+  "description": "Jupe crayon professionnelle noire. Longueur genou, coupe parfaite.",
+  "category": "Femme",
+  "subcategory": "Jupes",
+  "images": [
+    "assets/images/products/jupecrayon4.jpg",
+    "assets/images/products/jupecrayon3.jpg",
+    "assets/images/products/jupecrayon2.jpg",
+    "assets/images/products/jupecrayon1.jpg"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 50,
+  "featured": false
+}

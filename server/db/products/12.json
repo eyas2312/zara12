@@ -1,0 +1,23 @@
+{
+  "id": 12,
+  "name": "Short Cargo",
+  "price": 39.99,
+  "description": "Short cargo pratique avec plusieurs poches. Idéal pour l'été.",
+  "category": "Homme",
+  "subcategory": "Shorts",
+  "images": [
+    "assets/images/products/shortencoton1.jpg",
+    "assets/images/products/shortencoton2.jpg",
+    "assets/images/products/shortencoton3.jpg",
+    "assets/images/products/shortencoton4.jpg"
+  ],
+  "sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36"
+  ],
+  "stock": 85,
+  "featured": false
+}

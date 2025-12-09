@@ -1,0 +1,93 @@
+<div class="shop-page">
+    <div class="shop-container">
+        <!-- Filters Sidebar -->
+        <aside class="filters-sidebar">
+            <h3>Filtres</h3>
+
+            <!-- Category Filter -->
+            <div class="filter-group">
+                <h4>Catégorie</h4>
+                <select [(ngModel)]="selectedCategory" (change)="onCategoryChange()" class="filter-select">
+                    <option value="">Toutes les catégories</option>
+                    <option *ngFor="let category of categories" [value]="category.name">
+                        {{ category.name }}
+                    </option>
+                </select>
+            </div>
+
+            <!-- Subcategory Filter -->
+            <div class="filter-group" *ngIf="selectedCategory && selectedCategoryData">
+                <h4>Sous-catégorie</h4>
+                <select [(ngModel)]="selectedSubcategory" (change)="onSubcategoryChange()" class="filter-select">
+                    <option value="">Toutes les sous-catégories</option>
+                    <option *ngFor="let sub of selectedCategoryData.subcategories" [value]="sub">
+                        {{ sub }}
+                    </option>
+                </select>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-group">
+                <h4>Fourchette de Prix</h4>
+                <div class="price-inputs">
+                    <input type="number" [(ngModel)]="minPrice" (change)="onPriceFilterChange()" placeholder="Min"
+                        class="price-input" />
+                    <span>-</span>
+                    <input type="number" [(ngModel)]="maxPrice" (change)="onPriceFilterChange()" placeholder="Max"
+                        class="price-input" />
+                </div>
+            </div>
+
+            <!-- Sort Filter -->
+            <div class="filter-group">
+                <h4>Trier par</h4>
+                <select [(ngModel)]="sortBy" (change)="onSortChange()" class="filter-select">
+                    <option value="">Défaut</option>
+                    <option value="price-asc">Prix: Croissant</option>
+                    <option value="price-desc">Prix: Décroissant</option>
+                    <option value="name-asc">Nom: A à Z</option>
+                    <option value="name-desc">Nom: Z à A</option>
+                </select>
+            </div>
+        </aside>
+
+        <!-- Products Grid -->
+        <div class="products-section">
+            <div class="products-header">
+                <h2>Produits</h2>
+                <p class="results-count">{{ filteredProducts.length }} produits trouvés</p>
+            </div>
+
+            <div class="products-grid" *ngIf="paginatedProducts.length > 0; else noProducts">
+                <div *ngFor="let product of paginatedProducts" class="product-card">
+                    <a [routerLink]="['/product', product.id]">
+                        <div class="product-image">
+                            <img src={{product.images[0]}} alt="" srcset="">
+                        </div>
+                        <div class="product-info">
+                            <h3>{{ product.name }}</h3>
+                            <h3>{{ product.price  }} DT</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <ng-template #noProducts>
+                <div class="no-products">
+                    <p>Aucun produit trouvé correspondant à vos filtres.</p>
+                </div>
+            </ng-template>
+
+            <!-- Pagination -->
+            <div class="pagination" *ngIf="totalPages > 1">
+                <button (click)="previousPage()" [disabled]="currentPage === 1" class="pagination-btn">
+                    Précédent
+                </button>
+                <span class="pagination-info">Page {{ currentPage }} sur {{ totalPages }}</span>
+                <button (click)="nextPage()" [disabled]="currentPage === totalPages" class="pagination-btn">
+                    Suivant
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

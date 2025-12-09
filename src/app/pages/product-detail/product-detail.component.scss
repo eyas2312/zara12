@@ -1,0 +1,290 @@
+.product-detail-page {
+    padding: 2rem 0;
+    min-height: 100vh;
+}
+
+.product-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.product-images-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    .image-item {
+        width: 100%;
+        height: 500px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+
+            &:hover {
+                transform: scale(1.05);
+            }
+        }
+    }
+
+    .placeholder-image {
+        grid-column: span 2;
+        height: 500px;
+        background-color: #f5f5f5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        span {
+            font-size: 1.5rem;
+            color: #666;
+        }
+    }
+}
+
+.product-info {
+    h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+
+    .product-category {
+        color: #666;
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
+    .product-price {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+    }
+
+    .product-description {
+        margin-bottom: 2rem;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid #e0e0e0;
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.7;
+        }
+    }
+
+    .product-stock {
+        margin-bottom: 2rem;
+
+        .in-stock {
+            color: #4caf50;
+            font-weight: 600;
+        }
+
+        .out-of-stock {
+            color: #f44336;
+            font-weight: 600;
+        }
+    }
+
+    .size-selection,
+    .quantity-selection {
+        margin-bottom: 2rem;
+
+        h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+    }
+
+    .sizes {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+
+        .size-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid #e0e0e0;
+            background-color: #fff;
+            cursor: pointer;
+            font-weight: 500;
+            border-radius: 4px;
+            transition: all 0.3s;
+
+            &:hover {
+                border-color: #000;
+            }
+
+            &.selected {
+                background-color: #000;
+                color: #fff;
+                border-color: #000;
+            }
+        }
+    }
+
+    .quantity-controls {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: fit-content;
+
+        .qty-btn {
+            width: 40px;
+            height: 40px;
+            border: 2px solid #000;
+            background-color: #fff;
+            font-size: 1.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+
+            &:hover:not(:disabled) {
+                background-color: #000;
+                color: #fff;
+            }
+
+            &:disabled {
+                border-color: #ccc;
+                color: #ccc;
+                cursor: not-allowed;
+            }
+        }
+
+        .qty-input {
+            width: 80px;
+            padding: 0.75rem;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+    }
+
+    .actions {
+        display: flex;
+        gap: 1rem;
+        margin-top: 3rem;
+
+        .btn-add-cart {
+            flex: 1;
+            padding: 1.25rem 2rem;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+
+            &:hover:not(:disabled) {
+                background-color: #333;
+                transform: translateY(-2px);
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            }
+
+            &:disabled {
+                background-color: #ccc;
+                cursor: not-allowed;
+            }
+        }
+
+        .btn-continue {
+            padding: 1.25rem 2rem;
+            background-color: #fff;
+            color: #000;
+            border: 2px solid #000;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+
+            &:hover {
+                background-color: #000;
+                color: #fff;
+            }
+        }
+    }
+}
+
+.not-found {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .btn-back {
+        padding: 1rem 2rem;
+        background-color: #000;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: background-color 0.3s;
+
+        &:hover {
+            background-color: #333;
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .product-images-grid .image-item {
+        height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-container {
+        padding: 0 1rem;
+    }
+
+    .product-info {
+        h1 {
+            font-size: 2rem;
+        }
+
+        .product-price {
+            font-size: 1.75rem;
+        }
+
+        .actions {
+            flex-direction: column;
+        }
+    }
+}

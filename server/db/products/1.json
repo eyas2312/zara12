@@ -1,0 +1,23 @@
+{
+  "id": 1,
+  "name": "Blazer Classique Noir",
+  "price": 89.99,
+  "description": "Blazer noir élégant avec une coupe ajustée. Parfait pour les occasions formelles ou les réunions d'affaires.",
+  "category": "Femme",
+  "subcategory": "Vestes",
+  "images": [
+    "assets/images/products/BlazerClassiqueNoir1.png",
+    "assets/images/products/BlazerClassiqueNoir2.png",
+    "assets/images/products/BlazerClassiqueNoir3.jpg",
+    "assets/images/products/BlazerClassiqueNoir4.webp"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 50,
+  "featured": true
+}

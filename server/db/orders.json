@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1764285585818,
+    "date": "2025-11-27T23:19:45.818Z",
+    "userId": 1764281784857,
+    "customerName": "khaled",
+    "total": 139.98,
+    "items": [
+      {
+        "productId": 3,
+        "name": "Jean Slim Fit",
+        "price": 69.99,
+        "quantity": 2,
+        "total": 139.98
+      }
+    ]
+  },
+  {
+    "id": 1764289072471,
+    "date": "2025-11-28T00:17:52.471Z",
+    "userId": 1764281784857,
+    "customerName": "khaled",
+    "total": 89.99,
+    "items": [
+      {
+        "productId": 1,
+        "name": "Blazer Classique Noir",
+        "price": 89.99,
+        "quantity": 1,
+        "total": 89.99
+      }
+    ]
+  },
+  {
+    "id": 1764325335907,
+    "date": "2025-11-28T10:22:15.908Z",
+    "userId": 1764281784857,
+    "customerName": "khaled",
+    "total": 199.96,
+    "items": [
+      {
+        "productId": 2,
+        "name": "Chemise en Lin Blanc",
+        "price": 49.99,
+        "quantity": 4,
+        "total": 199.96
+      }
+    ]
+  },
+  {
+    "id": 1764329979033,
+    "date": "2025-11-28T11:39:39.033Z",
+    "userId": 1764329773822,
+    "customerName": "HYBA",
+    "total": 3599.5499999999997,
+    "items": [
+      {
+        "productId": 4,
+        "name": "Robe d'Été Florale",
+        "price": 79.99,
+        "quantity": 45,
+        "total": 3599.5499999999997
+      }
+    ]
+  },
+  {
+    "id": 1764338429963,
+    "date": "2025-11-28T14:00:29.965Z",
+    "userId": 1764329773822,
+    "customerName": "khaled",
+    "total": 269.96999999999997,
+    "items": [
+      {
+        "productId": 1,
+        "name": "Blazer Classique Noir",
+        "price": 89.99,
+        "quantity": 3,
+        "total": 269.96999999999997
+      }
+    ]
+  }
+]

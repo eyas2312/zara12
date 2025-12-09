@@ -1,0 +1,36 @@
+[
+    {
+        "id": 1,
+        "name": "Femme",
+        "subcategories": [
+            "Vestes",
+            "Chemises",
+            "Robes",
+            "Pantalons",
+            "Chaussures",
+            "Accessoires"
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Homme",
+        "subcategories": [
+            "Vestes",
+            "Chemises",
+            "Pantalons",
+            "Chaussures",
+            "Accessoires"
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Enfant",
+        "subcategories": [
+            "Vestes",
+            "Chemises",
+            "Pantalons",
+            "Chaussures",
+            "Accessoires"
+        ]
+    }
+]

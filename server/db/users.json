@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@zara.com",
+    "password": "admin",
+    "role": "admin"
+  },
+  {
+    "id": 1764258335306,
+    "username": "dali",
+    "email": "admin@iset.tn",
+    "password": "admin123",
+    "role": "user"
+  },
+  {
+    "id": 1764281784857,
+    "username": "khaledbriki",
+    "email": "khlifimohamedali992@gmail.com",
+    "password": "kkmmmm",
+    "role": "user"
+  },
+  {
+    "id": 1764326734843,
+    "username": "aya",
+    "email": "aya@gmail.com",
+    "password": "ayaaya",
+    "role": "user"
+  },
+  {
+    "id": 1764329773822,
+    "username": "HYBAEZZAR",
+    "email": "hybaezzar@gmail.com",
+    "password": "hyba1234",
+    "role": "user"
+  }
+]

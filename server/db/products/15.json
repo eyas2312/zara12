@@ -1,0 +1,23 @@
+{
+  "id": 15,
+  "name": "Manteau d'Hiver Enfant",
+  "price": 149.99,
+  "description": "Manteau d'hiver chaud avec capuche. Extérieur résistant à l'eau.",
+  "category": "Enfant",
+  "subcategory": "Vestes",
+  "images": [
+    "assets/images/products/Manteaud'HiverEnfant1.jpg",
+    "assets/images/products/Manteaud'HiverEnfant2.jpg",
+    "assets/images/products/Manteaud'HiverEnfant3.jpg",
+    "assets/images/products/Manteaud'HiverEnfant4.jpg"
+  ],
+  "sizes": [
+    "4A",
+    "6A",
+    "8A",
+    "10A",
+    "12A"
+  ],
+  "stock": 30,
+  "featured": false
+}

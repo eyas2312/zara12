@@ -1,0 +1,213 @@
+.home-page {
+    min-height: 100vh;
+}
+
+.hero {
+    height: 600px;
+    background: linear-gradient(135deg, #000 0%, #434343 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 4rem;
+
+    .hero-content {
+        max-width: 800px;
+        padding: 2rem;
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #ddd;
+        }
+    }
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 1rem 3rem;
+    background-color: #fff;
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    transition: all 0.3s;
+
+    &:hover {
+        background-color: #000;
+        color: #fff;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+}
+
+.categories-section,
+.new-arrivals {
+    max-width: 1400px;
+    margin: 0 auto 4rem;
+    padding: 0 2rem;
+
+    h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.category-card {
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+
+    .category-image {
+        height: 400px;
+        background-color: #f5f5f5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        overflow: hidden;
+        position: relative;
+        transition: transform 0.3s;
+
+        &:hover {
+            transform: scale(1.02);
+        }
+
+        .category-name {
+            font-size: 2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+    }
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    a {
+        text-decoration: none;
+        color: #000;
+    }
+
+    .product-image {
+        height: 400px;
+        margin-bottom: 1rem;
+        overflow: hidden;
+        border-radius: 8px;
+
+        .placeholder-image {
+            width: 100%;
+            height: 100%;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+
+            span {
+                font-size: 1.1rem;
+                font-weight: 500;
+                padding: 1rem;
+                text-align: center;
+            }
+        }
+
+        &:hover .placeholder-image {
+            transform: scale(1.05);
+        }
+    }
+
+    .product-info {
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+    }
+}
+
+.cta-section {
+    background-color: #000;
+    color: #fff;
+    padding: 4rem 2rem;
+    text-align: center;
+
+    .cta-content {
+        max-width: 800px;
+        margin: 0 auto;
+
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #ddd;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 400px;
+
+        .hero-content {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            p {
+                font-size: 1.1rem;
+            }
+        }
+    }
+
+    .categories-section,
+    .new-arrivals {
+        padding: 0 1rem;
+
+        h2 {
+            font-size: 2rem;
+        }
+    }
+
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 1rem;
+    }
+}

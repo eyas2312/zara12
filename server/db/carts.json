@@ -1,0 +1,153 @@
+[
+  {
+    "userId": 1764258335306,
+    "items": [
+      {
+        "product": {
+          "id": 1,
+          "name": "Classic Black Blazer",
+          "price": 89.99,
+          "description": "Elegant black blazer with a tailored fit. Perfect for formal occasions or business meetings.",
+          "category": "Women",
+          "subcategory": "Jackets",
+          "images": [
+            "assets/images/products/blazer-black-1.jpg",
+            "assets/images/products/blazer-black-2.jpg"
+          ],
+          "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "stock": 50,
+          "featured": true
+        },
+        "quantity": 2,
+        "size": "XS"
+      },
+      {
+        "product": {
+          "id": 1,
+          "name": "Blazer Classique Noir",
+          "price": 89.99,
+          "description": "Blazer noir élégant avec une coupe ajustée. Parfait pour les occasions formelles ou les réunions d'affaires.",
+          "category": "Femme",
+          "subcategory": "Vestes",
+          "images": [
+            "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1532453288672-3a27e9be9efd?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1550614000-4b9519e02a48?q=80&w=1000&auto=format&fit=crop"
+          ],
+          "sizes": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL"
+          ],
+          "stock": 50,
+          "featured": true
+        },
+        "quantity": 1,
+        "size": "S"
+      },
+      {
+        "product": {
+          "id": 2,
+          "name": "Chemise en Lin Blanc",
+          "price": 49.99,
+          "description": "Chemise légère en lin blanc, idéale pour l'été. Respirante et confortable.",
+          "category": "Homme",
+          "subcategory": "Chemises",
+          "images": [
+            "https://images.unsplash.com/photo-1589310243389-96a5483213a8?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1589310243389-96a5483213a8?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1589310243389-96a5483213a8?q=80&w=1000&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1589310243389-96a5483213a8?q=80&w=1000&auto=format&fit=crop"
+          ],
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "stock": 75,
+          "featured": true
+        },
+        "quantity": 3,
+        "size": "M"
+      }
+    ]
+  },
+  {
+    "userId": 1764281784857,
+    "items": []
+  },
+  {
+    "userId": 1,
+    "items": []
+  },
+  {
+    "userId": 1764329773822,
+    "items": [
+      {
+        "product": {
+          "id": 17,
+          "name": "Jogging Sport",
+          "price": 44.99,
+          "description": "Pantalon de jogging confortable avec taille élastique.",
+          "category": "Homme",
+          "subcategory": "Pantalons",
+          "images": [
+            "assets/images/products/JoggingSport1.png",
+            "assets/images/products/JoggingSport2.png",
+            "assets/images/products/JoggingSport3.png",
+            "assets/images/products/JoggingSport4.png"
+          ],
+          "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+          ],
+          "stock": 100,
+          "featured": false
+        },
+        "quantity": 1,
+        "size": "XXL"
+      },
+      {
+        "product": {
+          "id": 6,
+          "name": "T-Shirt Rayé Enfant",
+          "price": 29.99,
+          "description": "T-shirt décontracté rayé bleu marine et blanc. 100% coton.",
+          "category": "Enfant",
+          "subcategory": "T-Shirts",
+          "images": [
+            "assets/images/products/T-ShirtRayéEnfant1.webp",
+            "assets/images/products/T-ShirtRayéEnfant2.webp",
+            "assets/images/products/T-ShirtRayéEnfant3.webp",
+            "assets/images/products/T-ShirtRayéEnfant4.webp"
+          ],
+          "sizes": [
+            "4A",
+            "6A",
+            "8A",
+            "10A",
+            "12A"
+          ],
+          "stock": 80,
+          "featured": false
+        },
+        "quantity": 1,
+        "size": "4A"
+      }
+    ]
+  }
+]

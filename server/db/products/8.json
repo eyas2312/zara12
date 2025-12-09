@@ -1,0 +1,24 @@
+{
+  "id": 8,
+  "name": "Pantalon Chino",
+  "price": 54.99,
+  "description": "Pantalon chino classique beige. Coupe confortable pour tous les jours.",
+  "category": "Homme",
+  "subcategory": "Pantalons",
+  "images": [
+    "assets/images/products/pantalonchino1.jpg",
+    "assets/images/products/pantalonchino2.jpg",
+    "assets/images/products/pantalonchino3.jpg",
+    "assets/images/products/pantalonchino4.jpg"
+  ],
+  "sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38"
+  ],
+  "stock": 90,
+  "featured": false
+}

@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "name": "Veste en Cuir",
+  "price": 199.99,
+  "description": "Veste en cuir premium avec fermeture éclair. Un style intemporel.",
+  "category": "Homme",
+  "subcategory": "Vestes",
+  "images": [
+    "assets/images/products/VesteenCuir1.webp",
+    "assets/images/products/VesteenCuir2.webp",
+    "assets/images/products/VesteenCuir3.webp",
+    "assets/images/products/VesteenCuir4.webp"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 30,
+  "featured": true
+}

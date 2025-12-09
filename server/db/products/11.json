@@ -1,0 +1,22 @@
+{
+  "id": 11,
+  "name": "Chemisier en Soie",
+  "price": 69.99,
+  "description": "Chemisier élégant en soie ivoire. Parfait pour le bureau ou une soirée.",
+  "category": "Femme",
+  "subcategory": "Chemises",
+  "images": [
+    "assets/images/products/ChemisierenSoie1.png",
+    "assets/images/products/ChemisierenSoie2.png",
+    "assets/images/products/ChemisierenSoie3.png",
+    "assets/images/products/ChemisierenSoie4.png"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 40,
+  "featured": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": 17,
+  "name": "Jogging Sport",
+  "price": 44.99,
+  "description": "Pantalon de jogging confortable avec taille élastique.",
+  "category": "Homme",
+  "subcategory": "Pantalons",
+  "images": [
+    "assets/images/products/JoggingSport1.png",
+    "assets/images/products/JoggingSport2.png",
+    "assets/images/products/JoggingSport3.png",
+    "assets/images/products/JoggingSport4.png"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 100,
+  "featured": false
+}

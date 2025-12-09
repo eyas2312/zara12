@@ -1,0 +1,23 @@
+{
+  "id": 6,
+  "name": "T-Shirt Rayé Enfant",
+  "price": 29.99,
+  "description": "T-shirt décontracté rayé bleu marine et blanc. 100% coton.",
+  "category": "Enfant",
+  "subcategory": "T-Shirts",
+  "images": [
+    "assets/images/products/T-ShirtRayéEnfant1.webp",
+    "assets/images/products/T-ShirtRayéEnfant2.webp",
+    "assets/images/products/T-ShirtRayéEnfant3.webp",
+    "assets/images/products/T-ShirtRayéEnfant4.webp"
+  ],
+  "sizes": [
+    "4A",
+    "6A",
+    "8A",
+    "10A",
+    "12A"
+  ],
+  "stock": 80,
+  "featured": false
+}

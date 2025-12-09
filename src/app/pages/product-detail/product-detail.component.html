@@ -1,0 +1,70 @@
+<div class="product-detail-page" *ngIf="product">
+    <div class="product-container">
+        <!-- Product Images -->
+        <div class="product-images-grid">
+            <div *ngFor="let image of product.images; let i = index" class="image-item">
+                <img [src]="image" [alt]="product.name + ' view ' + (i + 1)" (error)="onDetailImgError($event, i)"
+                    referrerpolicy="no-referrer">
+            </div>
+            <div *ngIf="!product.images || product.images.length === 0" class="placeholder-image">
+                <span>{{ product.name }}</span>
+            </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-info">
+            <h1>{{ product.name }}</h1>
+            <p class="product-category">{{ product.category }} - {{ product.subcategory }}</p>
+            <p class="product-price">{{ product.price | currency:'TND':'DT ' }}</p>
+
+            <div class="product-description">
+                <h3>Description</h3>
+                <p>{{ product.description }}</p>
+            </div>
+
+            <div class="product-stock" *ngIf="product.stock > 0">
+                <span class="in-stock">En Stock ({{ product.stock }} disponibles)</span>
+            </div>
+            <div class="product-stock" *ngIf="product.stock === 0">
+                <span class="out-of-stock">Rupture de stock</span>
+            </div>
+
+            <!-- Size Selection -->
+            <div class="size-selection">
+                <h4>Choisir la Taille</h4>
+                <div class="sizes">
+                    <button *ngFor="let size of product.sizes" [class.selected]="selectedSize === size"
+                        (click)="selectedSize = size" class="size-btn">
+                        {{ size }}
+                    </button>
+                </div>
+            </div>
+
+            <!-- Quantity Selection -->
+            <div class="quantity-selection">
+                <h4>Quantité</h4>
+                <div class="quantity-controls">
+                    <button (click)="decreaseQuantity()" class="qty-btn">-</button>
+                    <input type="number" [(ngModel)]="quantity" min="1" [max]="product.stock" class="qty-input"
+                        readonly />
+                    <button (click)="increaseQuantity()" [disabled]="quantity >= product.stock"
+                        class="qty-btn">+</button>
+                </div>
+            </div>
+
+            <!-- Add to Cart -->
+            <div class="actions">
+                <button (click)="addToCart()" [disabled]="product.stock === 0 || !selectedSize" class="btn-add-cart">
+                    <span *ngIf="!addedToCart">Ajouter au Panier</span>
+                    <span *ngIf="addedToCart">✓ Ajouté!</span>
+                </button>
+                <a routerLink="/shop" class="btn-continue">Continuer mes achats</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="not-found" *ngIf="!product">
+    <h2>Produit Non Trouvé</h2>
+    <a routerLink="/shop" class="btn-back">Retour à la boutique</a>
+</div>

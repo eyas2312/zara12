@@ -1,0 +1,23 @@
+{
+  "id": 14,
+  "name": "Polo Bleu Marine",
+  "price": 34.99,
+  "description": "Polo classique bleu marine. Tissu piqué confortable.",
+  "category": "Homme",
+  "subcategory": "Chemises",
+  "images": [
+    "assets/images/products/PoloBleuMarine2.jpg",
+    "assets/images/products/PoloBleuMarine1.jpg",
+    "assets/images/products/PoloBleuMarine3.jpg",
+    "assets/images/products/PoloBleuMarine4.jpg"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 95,
+  "featured": false
+}

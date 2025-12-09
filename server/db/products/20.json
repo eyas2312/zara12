@@ -1,0 +1,23 @@
+{
+  "id": 20,
+  "name": "Trench Coat",
+  "price": 129.99,
+  "description": "Trench coat classique camel. Taille ceinturée, double boutonnage.",
+  "category": "Femme",
+  "subcategory": "Vestes",
+  "images": [
+    "assets/images/products/Trenchcoat1.png",
+    "assets/images/products/Trenchcoat2.png",
+    "assets/images/products/Trenchcoat4.png",
+    "assets/images/products/Trenchcoat3.png"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 38,
+  "featured": true
+}

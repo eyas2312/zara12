@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "name": "Jean Slim Fit",
+  "price": 69.99,
+  "description": "Jean slim classique en denim bleu foncé. Polyvalent et durable.",
+  "category": "Homme",
+  "subcategory": "Pantalons",
+  "images": [
+    "assets/images/products/JeanSlimFit1.webp",
+    "assets/images/products/JeanSlimFit2.webp",
+    "assets/images/products/JeanSlimFit3.webp",
+    "assets/images/products/JeanSlimFit4.webp"
+  ],
+  "sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36"
+  ],
+  "stock": 97,
+  "featured": false
+}

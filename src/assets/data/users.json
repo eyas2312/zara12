@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "email": "admin@fashionstore.com",
+        "password": "admin123",
+        "role": "user"
+    },
+    {
+        "id": 2,
+        "username": "john_doe",
+        "email": "john@example.com",
+        "password": "password123",
+        "role": "user"
+    },
+    {
+        "id": 3,
+        "username": "jane_smith",
+        "email": "jane@example.com",
+        "password": "password123",
+        "role": "user"
+    }
+]

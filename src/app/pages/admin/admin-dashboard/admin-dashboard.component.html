@@ -1,0 +1,138 @@
+<div class="admin-dashboard">
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <nav>
+            <button [class.active]="activeTab === 'overview'" (click)="activeTab = 'overview'">
+                Vue d'ensemble
+            </button>
+            <button [class.active]="activeTab === 'users'" (click)="activeTab = 'users'">
+                Clients & Dépenses
+            </button>
+            <button [class.active]="activeTab === 'products'" (click)="activeTab = 'products'">
+                Gestion Produits
+            </button>
+        </nav>
+    </div>
+
+    <div class="content">
+        <div *ngIf="loading" class="loading">Chargement...</div>
+
+        <div *ngIf="!loading">
+            <!-- Overview Tab -->
+            <div *ngIf="activeTab === 'overview'" class="tab-content">
+                <h1>Vue d'ensemble</h1>
+                <div class="stats-grid" *ngIf="stats">
+                    <div class="stat-card earnings">
+                        <h3>Gains Totaux</h3>
+                        <p class="amount">{{ stats.earnings | currency:'TND':'DT ' }}</p>
+                    </div>
+                    <div class="stat-card orders">
+                        <h3>Commandes Totales</h3>
+                        <p class="amount">{{ stats.totalOrders }}</p>
+                    </div>
+                    <div class="stat-card users">
+                        <h3>Clients Inscrits</h3>
+                        <p class="amount">{{ stats.userStats.length }}</p>
+                    </div>
+                </div>
+                <div *ngIf="!stats">Aucune statistique disponible.</div>
+            </div>
+
+            <!-- Users Tab -->
+            <div *ngIf="activeTab === 'users'" class="tab-content">
+                <h1>Clients & Dépenses</h1>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Nom</th>
+                            <th>Email</th>
+                            <th>Commandes</th>
+                            <th>Total Dépensé</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let user of stats?.userStats || []">
+                            <td>{{ user.username }}</td>
+                            <td>{{ user.email }}</td>
+                            <td>{{ user.orderCount }}</td>
+                            <td class="amount">{{ user.totalSpent | currency:'TND':'DT ' }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Products Tab -->
+            <div *ngIf="activeTab === 'products'" class="tab-content">
+                <div class="header-actions">
+                    <h1>Gestion des Produits</h1>
+                    <button routerLink="/admin/add-product" class="btn-add">
+                        + Nouveau Produit
+                    </button>
+                </div>
+
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Nom</th>
+                            <th>Catégorie</th>
+                            <th>Prix</th>
+                            <th>Stock</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let product of products">
+                            <td>{{ product.name }}</td>
+                            <td>{{ product.category }}</td>
+                            <td>{{ product.price | currency:'TND':'DT ' }}</td>
+                            <td>
+                                <input type="number" [ngModel]="product.stock"
+                                    (change)="updateStock(product, $any($event.target).value)" class="stock-input">
+                            </td>
+                            <td>
+                                <button (click)="openEditModal(product)" class="btn-edit">
+                                    Modifier
+                                </button>
+                                <button (click)="deleteProduct(product.id)" class="btn-delete">
+                                    Supprimer
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Product Modal -->
+    <div class="modal" *ngIf="showEditModal" (click)="closeEditModal()">
+        <div class="modal-content" (click)="$event.stopPropagation()">
+            <h2>Modifier le Produit</h2>
+
+            <form [formGroup]="editForm" (ngSubmit)="saveEditProduct()">
+                <div class="form-group">
+                    <label>Nom</label>
+                    <input type="text" formControlName="name">
+                </div>
+
+
+                <div class="form-group">
+                    <label>Images du produit</label>
+                    <p class="hint">Entrez les chemins des images (ex: assets/images/products/produit1.jpg)</p>
+                    <div formArrayName="images">
+                        <div *ngFor="let imgControl of editImagesArray.controls; let i = index"
+                            class="image-input-group">
+                            <label>Image {{ i + 1 }}</label>
+                            <input type="text" [formControlName]="i" placeholder="Chemin de l'image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" (click)="closeEditModal()" class="btn-cancel">Annuler</button>
+                    <button type="submit" class="btn-submit">Sauvegarder</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

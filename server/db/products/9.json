@@ -1,0 +1,22 @@
+{
+  "id": 9,
+  "name": "Veste en Jean",
+  "price": 74.99,
+  "description": "Veste en jean classique avec fermeture boutonnée. Un indispensable.",
+  "category": "Femme",
+  "subcategory": "Vestes",
+  "images": [
+    "assets/images/products/vesteenjean1.jpg",
+    "assets/images/products/vesteenjean2.jpg",
+    "assets/images/products/vesteenjean3.jpg",
+    "assets/images/products/vesteenjean4.jpg"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 55,
+  "featured": false
+}

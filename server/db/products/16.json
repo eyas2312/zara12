@@ -1,0 +1,23 @@
+{
+  "id": 16,
+  "name": "Gilet en Tricot",
+  "price": 64.99,
+  "description": "Gilet doux en tricot avec boutons. Disponible en bordeaux.",
+  "category": "Femme",
+  "subcategory": "Pulls",
+  "images": [
+    "assets/images/products/GiletenTricot1.png",
+    "assets/images/products/GiletenTricot2.png",
+    "assets/images/products/GiletenTricot3.png",
+    "assets/images/products/GiletenTricot4.png"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 65,
+  "featured": false
+}

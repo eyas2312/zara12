@@ -1,0 +1,53 @@
+<div class="home-page">
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Mode Minimaliste</h1>
+            <p>Découvrez des pièces intemporelles pour chaque occasion</p>
+            <a routerLink="/shop" class="btn-cta">Acheter Maintenant</a>
+        </div>
+    </section>
+
+    <section class="categories-section">
+        <h2>Parcourir par Catégorie</h2>
+        <div class="categories-grid">
+            <div *ngFor="let category of categories" class="category-card">
+                <a [routerLink]="['/shop']" [queryParams]="{ category: category.name }">
+                    <div class="category-image">
+                        <span class="category-name">{{ category.name }}</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="new-arrivals">
+        <h2>Nouveautés</h2>
+        <div class="products-grid">
+            <div *ngFor="let product of featuredProducts" class="product-card">
+                <a [routerLink]="['/product', product.id]">
+                    <div class="product-image">
+                        <img *ngIf="product.images && product.images.length > 0" [src]="product.images[0]"
+                            [alt]="product.name" (error)="onImageError($event, product)" referrerpolicy="no-referrer">
+                        <div *ngIf="!product.images || product.images.length === 0" class="placeholder-image">
+                            <span>{{ product.name }}</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>{{ product.name }}</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Rejoignez Notre Communauté</h2>
+            <p>Accédez en exclusivité aux nouvelles collections et offres spéciales</p>
+            <a routerLink="/register" class="btn-cta">S'inscrire</a>
+        </div>
+    </section>
+</div>

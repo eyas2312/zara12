@@ -1,0 +1,22 @@
+{
+  "id": 18,
+  "name": "Robe Maxi",
+  "price": 89.99,
+  "description": "Robe maxi élégante bleu profond. Parfaite pour les occasions spéciales.",
+  "category": "Femme",
+  "subcategory": "Robes",
+  "images": [
+    "assets/images/products/robemaxi1.jpg",
+    "assets/images/products/robemaxi2.jpg",
+    "assets/images/products/robemaxi3.jpg",
+    "assets/images/products/robemaxi4.jpg"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 42,
+  "featured": true
+}

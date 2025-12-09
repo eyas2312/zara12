@@ -1,0 +1,23 @@
+{
+  "id": 2,
+  "name": "Chemise en Lin Blanc",
+  "price": 49.99,
+  "description": "Chemise légère en lin blanc, idéale pour l'été. Respirante et confortable.",
+  "category": "Homme",
+  "subcategory": "Chemises",
+  "images": [
+    "assets/images/products/chemiseenlin-blanc1.jpg",
+    "assets/images/products/chemiseenlin-blanc2.jpg.png",
+    "assets/images/products/chemiseenlin-blanc3.jpg.png",
+    "assets/images/products/chemiseenlin-blanc4.jpg.png"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "stock": 75,
+  "featured": true
+}

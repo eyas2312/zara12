@@ -1,0 +1,47 @@
+<header class="header">
+  <div class="header-container">
+    <div class="logo">
+      <a routerLink="/">FashionStore</a>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" [(ngModel)]="searchTerm" (keyup.enter)="search()" placeholder="Rechercher des produits..."
+        class="search-input" />
+      <button (click)="search()" class="search-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="header-nav">
+      <a routerLink="/shop" routerLinkActive="active">Boutique</a>
+      <a routerLink="/about" routerLinkActive="active">À Propos</a>
+      <a routerLink="/contact" routerLinkActive="active">Contact</a>
+      <a *ngIf="isAdmin()" routerLink="/admin" routerLinkActive="active" class="admin-link">Gérer</a>
+    </nav>
+
+    <div class="header-actions">
+      <div *ngIf="currentUser; else loginButtons" class="user-info">
+        <span class="username">{{ currentUser.username }}</span>
+        <button (click)="logout()" class="btn-logout">Déconnexion</button>
+      </div>
+      <ng-template #loginButtons>
+        <a routerLink="/login" class="btn-link">Connexion</a>
+        <a routerLink="/register" class="btn-link btn-primary">Inscription</a>
+      </ng-template>
+
+      <a routerLink="/cart" class="cart-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span *ngIf="cartItemCount > 0" class="cart-badge">{{ cartItemCount }}</span>
+      </a>
+    </div>
+  </div>
+</header>

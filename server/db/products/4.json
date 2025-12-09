@@ -1,0 +1,22 @@
+{
+  "id": 4,
+  "name": "Robe d'Été Florale",
+  "price": 79.99,
+  "description": "Magnifique robe d'été à imprimé floral. Tissu léger et fluide.",
+  "category": "Femme",
+  "subcategory": "Robes",
+  "images": [
+    "assets/images/products/Robed'ÉtéFlorale1.jpg",
+    "assets/images/products/Robed'ÉtéFlorale2.webp",
+    "assets/images/products/Robed'ÉtéFlorale3.webp",
+    "assets/images/products/Robed'ÉtéFlorale4.webp"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+  ],
+  "stock": 45,
+  "featured": true
+}

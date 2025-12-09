@@ -1,0 +1,23 @@
+{
+  "id": 7,
+  "name": "Pull en Laine",
+  "price": 59.99,
+  "description": "Pull confortable en laine gris anthracite. Parfait pour le temps froid.",
+  "category": "Femme",
+  "subcategory": "Pulls",
+  "images": [
+    "assets/images/products/pullenlaine1.jpg",
+    "assets/images/products/pullenlaine2.jpg",
+    "assets/images/products/pullenlaine3.jpg",
+    "assets/images/products/pullenlaine4.jpg"
+  ],
+  "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+  ],
+  "stock": 60,
+  "featured": false
+}

@@ -1,0 +1,79 @@
+<div class="add-product-page">
+    <div class="container">
+        <div class="header">
+            <h1>Nouveau Produit</h1>
+            <a routerLink="/admin" class="btn-back">Retour</a>
+        </div>
+
+        <form [formGroup]="productForm" (ngSubmit)="onSubmit()" class="product-form">
+            <!-- Basic Info -->
+            <div class="form-section">
+                <h2>Informations de base</h2>
+
+                <div class="form-group">
+                    <label>Nom du produit</label>
+                    <input type="text" formControlName="name" placeholder="Ex: Chemise en Lin">
+                </div>
+
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea formControlName="description" rows="3"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Prix (DT)</label>
+                        <input type="number" formControlName="price" step="0.01">
+                    </div>
+                    <div class="form-group">
+                        <label>Stock initial</label>
+                        <input type="number" formControlName="stock">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Catégorie</label>
+                        <select formControlName="category">
+                            <option value="">Sélectionner...</option>
+                            <option *ngFor="let cat of categories" [value]="cat">{{ cat }}</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Sous-catégorie</label>
+                        <select formControlName="subcategory">
+                            <option value="">Sélectionner...</option>
+                            <option *ngFor="let sub of subcategories" [value]="sub">{{ sub }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Images -->
+            <div class="form-section">
+                <h2>Images (4 requises)</h2>
+                <p class="hint">Entrez seulement le nom des images (ex: produit1.jpg). Le préfixe
+                    "assets/images/products/" sera ajouté automatiquement.</p>
+
+                <div formArrayName="images">
+                    <div *ngFor="let img of images.controls; let i=index" class="form-group">
+                        <label>Image {{ i + 1 }}</label>
+                        <div class="input-with-prefix">
+                            <span class="prefix">assets/images/products/</span>
+                            <input type="text" [formControlName]="i" placeholder="produit{{ i + 1 }}.jpg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="error-alert" *ngIf="error">{{ error }}</div>
+
+            <div class="actions">
+                <button type="button" routerLink="/admin" class="btn-cancel">Annuler</button>
+                <button type="submit" [disabled]="productForm.invalid || loading" class="btn-submit">
+                    {{ loading ? 'Création...' : 'Créer le Produit' }}
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
